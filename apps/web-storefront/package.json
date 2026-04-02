@@ -1,0 +1,46 @@
+{
+  "name": "@modular-commerce/web-storefront",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "eslint src --max-warnings=0",
+    "typecheck": "tsc --project tsconfig.json --noEmit",
+    "format": "prettier --check src"
+  },
+  "dependencies": {
+    "@emotion/cache": "11.14.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@hookform/resolvers": "^5.0.1",
+    "@modular-commerce/config": "workspace:*",
+    "@modular-commerce/i18n": "workspace:*",
+    "@modular-commerce/shared-utils": "workspace:*",
+    "@modular-commerce/types": "workspace:*",
+    "@modular-commerce/ui": "workspace:*",
+    "@mui/icons-material": "7.3.5",
+    "@mui/material": "7.3.5",
+    "@mui/material-nextjs": "7.3.5",
+    "@tanstack/react-query": "^5.74.4",
+    "lucide-react": "^0.511.0",
+    "next": "^15.2.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-hook-form": "^7.56.4",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@modular-commerce/tsconfig": "workspace:*",
+    "@tailwindcss/postcss": "^4.1.4",
+    "@types/node": "^22.14.1",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.25.1",
+    "postcss": "^8.5.3",
+    "prettier": "^3.5.3",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3"
+  }
+}

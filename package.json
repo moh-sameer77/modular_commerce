@@ -1,0 +1,28 @@
+{
+  "name": "modular-commerce",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "format": "turbo format",
+    "db:generate": "pnpm --filter @modular-commerce/api db:generate",
+    "db:push": "pnpm --filter @modular-commerce/api db:push",
+    "db:seed": "pnpm --filter @modular-commerce/api db:seed"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.1",
+    "@next/eslint-plugin-next": "15.5.14",
+    "eslint": "^9.25.1",
+    "eslint-config-next": "^15.2.4",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.4",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.30.1"
+  }
+}
